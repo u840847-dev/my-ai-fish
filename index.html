@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>daidai 的 AI LINE 貼圖手札</title>
+<meta name="description" content="daidai 的 AI LINE 貼圖創作作品與心得：從不熟悉到完成作品，我學會耐性。">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E9EEF3;--paper:#FFFDF6;--ink:#2B2118;--sub:#5A4B3C;--blue:#2F5C8F;--blue-ink:#fff;--tape:#F3D98B;--glow:#F2B705;--line:#D9CFBE;
+--f:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC","Noto Sans CJK TC",sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#16191E;--paper:#272320;--ink:#F4EDE1;--sub:#CDBFAB;--blue:#8DB8EA;--blue-ink:#14202E;--tape:#7A6420;--glow:#F2C94C;--line:#4A4238}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 20px/1.9 var(--f);padding-bottom:96px}
+main{max-width:760px;margin:0 auto;padding:0 16px}
+section{scroll-margin-top:12px;padding:28px 0}
+.page{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:40px 22px 28px;position:relative;box-shadow:0 2px 0 var(--line)}
+.page::before{content:"";position:absolute;top:-14px;left:50%;width:120px;height:28px;margin-left:-60px;background:var(--tape);opacity:.85;transform:rotate(-2deg)}
+h1,h2{line-height:1.4;margin:0 0 .6em;font-weight:900}
+h1{font-size:clamp(34px,8vw,52px)}
+h2{font-size:clamp(26px,6vw,34px);color:var(--blue)}
+h2 small{display:block;font-size:20px;font-weight:700;color:var(--sub);letter-spacing:.1em}
+p{margin:0 0 1em}
+.hero-q{font-size:clamp(30px,7.5vw,46px);font-weight:900;line-height:1.5;color:var(--blue);margin:.4em 0}
+.intro{color:var(--sub)}
+.cover{display:block;width:180px;height:auto;margin:0 auto 8px;filter:drop-shadow(0 0 10px var(--glow))}
+blockquote{margin:1.2em 0;padding:14px 18px;border-left:6px solid var(--blue);font-size:24px;font-weight:700;line-height:1.7;background:color-mix(in srgb,var(--tape) 22%,transparent)}
+.btn,.tabs a,button{font:700 20px/1 var(--f);min-height:56px;min-width:56px;border-radius:10px;border:2px solid var(--blue);padding:0 22px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;background:transparent;color:var(--blue)}
+.btn.main{background:var(--blue);color:var(--blue-ink)}
+.btn:hover,button:hover{filter:brightness(1.1)}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:4px solid var(--glow);outline-offset:3px}
+.nav-row{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;background:var(--paper);border-top:2px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.tabs a{flex:1;min-width:0;min-height:60px;padding:0 2px;font-size:17px;border:0;border-radius:8px;color:var(--sub)}
+.tabs a[aria-current=true]{background:var(--blue);color:var(--blue-ink)}
+figure{margin:1.2em 0}
+figcaption{font-size:20px;color:var(--sub);margin-top:6px}
+figure img,figure video{width:100%;height:auto;border-radius:6px;display:block;background:#0002}
+.crop{aspect-ratio:4/3;overflow:hidden;border-radius:6px}
+.crop img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.pair{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.pair{grid-template-columns:1fr 1fr}}
+.group h3{font-size:24px;margin:1.4em 0 .4em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.grid button{width:100%;min-height:130px;padding:6px;border:0;border-radius:8px;background:color-mix(in srgb,var(--line) 35%,transparent)}
+.grid img{width:100%;height:120px;object-fit:contain;filter:drop-shadow(0 0 6px var(--glow));transition:transform .2s}
+.grid button:hover img{transform:rotate(-3deg) scale(1.05)}
+.bubbles{display:flex;flex-direction:column;gap:14px}
+.bubble{display:flex;gap:10px;align-items:flex-end}
+.bubble img{width:64px;height:64px;object-fit:contain;flex:none}
+.bubble p{margin:0;background:#06C75522;border:1px solid #06C75566;border-radius:20px 20px 20px 4px;padding:12px 18px}
+.end{margin-top:1.6em;padding-top:1em;border-top:2px dashed var(--line)}
+footer{text-align:center;color:var(--sub);padding:20px 0}
+dialog{border:0;border-radius:10px;padding:14px;background:var(--paper);color:var(--ink);max-width:min(92vw,520px);width:100%}
+dialog::backdrop{background:#000a}
+dialog img{width:100%;max-height:60vh;object-fit:contain}
+dialog .nav-row{justify-content:space-between;margin-top:8px}
+.cap{text-align:center;font-weight:700;margin:6px 0}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav class="tabs" id="tabs" aria-label="章節選單"></nav>
+<dialog id="lb" aria-label="貼圖放大"><img id="lbImg" alt=""><p class="cap" id="lbCap"></p>
+<div class="nav-row"><button id="lbPrev">上一張</button><button id="lbClose">關閉</button><button id="lbNext">下一張</button></div></dialog>
+<script>
+const A="assets/";
+const D={
+name:"daidai",
+intro:"我是daidai，四年級生，天天蠍座席學習AI互動，體驗70老年學習的耐力與能力。",
+tag:"AI LINE 貼圖創作心得",
+quote:"從不熟悉到完成作品，我學會耐性",
+cover:["00_封面.png","手持貼圖的 Q 版角色，戴圓框眼鏡、開心揮手"],
+sections:[
+{id:"why",tab:"WHY",mark:"WHY",title:"從自己開始，學著做網頁",
+ paras:["我想學習網頁製作，所以這次的貼圖，選擇用自己當主角，這樣學起來最方便。","表情、動作和生活情境，我也挑選比較貼近自己的樣子，用起來更貼切。","我希望透過這組貼圖，把學習的心情和想傳遞的訊息，分享給身邊的人。"],
+ quote:"我希望透過這組貼圖，把學習的心情和想傳遞的訊息，分享給身邊的人。"},
+{id:"how",tab:"HOW",mark:"HOW",title:"從靜態到全螢幕，一步一步做出來",
+ paras:["這組貼圖從靜態貼圖開始，接著做動態貼圖，再到全螢幕貼圖，過程中要經過分割、去背等步驟。","我印象最深的是靜態貼圖，因為剛開始學習，做出來特別有成就感。","後來遇到全螢幕的困難，我請 AI 和老師協助，一起把問題解決。"],
+ quote:"後來遇到全螢幕的困難，我請 AI 和老師協助，一起把問題解決。",
+ videos:[["1021起_張好_03.mp4","動態貼圖影片：在手機上點開預覽"],["1021起_張好_04.mp4","動態貼圖影片：動態貼圖編輯頁的操作"]]},
+{id:"works",tab:"作品",mark:"作品",title:"作品展間",lead:"三組貼圖，點一下可以放大。"},
+{id:"growth",tab:"GROWTH",mark:"GROWTH",title:"不熟悉的，慢慢也學會了",
+ paras:["從一開始不熟悉 AI 工具，到最後能獨立完成貼圖，我學到了與 AI 互動的新技能，也學會了耐性。","在跟 AI 互動、反覆修改的過程中，我覺得 AI 真是無所不能。","作品完成後，最有成就感的是突破了障礙。","希望這些技能，未來也能用在幫助別人的地方。"],
+ quote:"作品完成後，最有成就感的是突破了障礙。",
+ photos:[["1021起_張好_01.jpg","戴圓框眼鏡、穿灰藍色 polo 衫的女士，手持手機展示貼圖編輯頁","手持手機，展示貼圖編輯頁"],["1021起_張好_02.jpg","戴圓框眼鏡、穿灰藍色 polo 衫的女士，手持手機展示貼圖編輯頁","手持手機，展示貼圖編輯頁"]]},
+{id:"story",tab:"STORY",mark:"STORY",title:"大家歡喜，彼此更親近",
+ bubbles:["第一次把貼圖分享給家人和朋友時，大家都很歡喜。","這組貼圖也讓家人之間的互動變得更有趣、更親近。","經過這次的經驗，我體會到知識無遠弗屆。"],
+ quote:"經過這次的經驗，我體會到知識無遠弗屆。",
+ shot:["3-金魚.jpg","LINE 貼圖商店頁，貼圖組名稱「大大&呆呆」，下方是八張男孩貼圖","LINE 貼圖商店頁：大大&呆呆"],
+ end:"這次用自己當主角做 LINE 貼圖，從不熟悉 AI 工具，到靜態、動態、全螢幕一步步完成，我學會了耐性，也學會和 AI 互動的新技能。遇到困難時，有 AI 和老師幫忙，突破障礙後特別有成就感。看到家人朋友歡喜地收下貼圖，彼此更親近，我也體會到知識無遠弗屆。"}
+],
+groups:[
+{name:"戴眼鏡、穿花毛衣的 Q 版角色",items:[["00_封面.png","Q 版角色戴圓框眼鏡，笑著揮手"],["01.png","Q 版角色閉眼大笑，揮手"],["02.png","Q 版角色比 OK 手勢"],["03.png","Q 版角色雙手合十，旁邊有小花"],["04.png","Q 版角色雙手比讚"]]},
+{name:"藍色外套的戴眼鏡長者",items:[["05.png","穿藍色外套的長者，微笑"],["06.png","長者躺在床上，旁邊寫著「晚安」"],["07.png","長者閉眼抱住自己，旁邊有一顆愛心"],["08.png","長者比出三根手指"]]},
+{name:"大大&呆呆",items:[["00_封面_1.png","男孩雙手握筷，旁邊寫著「撐住」"],["01_1.png","男孩雙手握筷，旁邊寫著「撐住」"],["02_1.png","男孩抓著頭笑，上面寫著「不好意思」"],["03_1.png","男孩雙手扠腰皺眉，旁邊寫著「想吵架嗎」"],["04_1.png","男孩雙手比讚，旁邊寫著「沒問題」"],["05_1.png","男孩雙手合十，上面寫著「謝謝你」"],["06_1.png","男孩對著筆電，上面寫著「開會中」"],["07_1.png","男孩摸著肚子，上面寫著「吃飽了」"],["08_1.png","男孩伸手示意，旁邊寫著「等你喔」"]]}
+]};
+const E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const U=f=>A+encodeURI(f);
+const S=D.sections,flat=[];
+const next=(i)=>i<S.length-1?`<a class="btn main" href="#${S[i+1].id}">翻到下一頁</a>`:"";
+function sec(s,i){
+ let h=`<section id="${s.id}" aria-labelledby="${s.id}-h"><article class="page"><h2 id="${s.id}-h"><small>${E(s.mark)}</small>${E(s.title)}</h2>`;
+ if(s.lead)h+=`<p>${E(s.lead)}</p>`;
+ (s.paras||[]).forEach(p=>h+=`<p>${E(p)}</p>`);
+ if(s.quote)h+=`<blockquote>${E(s.quote)}</blockquote>`;
+ if(s.videos)h+=s.videos.map(v=>`<figure><video controls preload="none" playsinline src="${U(v[0])}" aria-label="${E(v[1])}"></video><figcaption>${E(v[1])}</figcaption></figure>`).join("");
+ if(s.id==="works")h+=D.groups.map((g,gi)=>`<div class="group"><h3>${E(g.name)}</h3><ul class="grid">${g.items.map(it=>{flat.push({f:it[0],a:it[1],g:g.name});return `<li><button data-i="${flat.length-1}" aria-label="放大：${E(it[1])}"><img src="${U(it[0])}" alt="${E(it[1])}" loading="lazy"></button></li>`}).join("")}</ul></div>`).join("");
+ if(s.photos)h+=`<div class="pair">`+s.photos.map(p=>`<figure><img src="${U(p[0])}" alt="${E(p[1])}" loading="lazy"><figcaption>${E(p[2])}</figcaption></figure>`).join("")+`</div>`;
+ if(s.bubbles)h+=`<div class="bubbles">`+s.bubbles.map((b,k)=>`<div class="bubble"><img src="${U(D.groups[2].items[[5,4,0][k]][0])}" alt="" ><p>${E(b)}</p></div>`).join("")+`</div>`;
+ if(s.shot)h+=`<figure><div class="crop"><img src="${U(s.shot[0])}" alt="${E(s.shot[1])}" loading="lazy"></div><figcaption>${E(s.shot[2])}</figcaption></figure>`;
+ if(s.end)h+=`<div class="end"><p>${E(s.end)}</p></div>`;
+ h+=`<div class="nav-row">${next(i)}<a class="btn" href="#top">回到首頁</a></div></article></section>`;
+ return h;
+}
+document.getElementById("app").innerHTML=
+`<section id="top" aria-labelledby="t"><article class="page"><img class="cover" src="${U(D.cover[0])}" alt="${E(D.cover[1])}">
+<p class="intro">${E(D.tag)}</p><h1 id="t">${E(D.name)} 的 AI LINE 貼圖手札</h1>
+<p class="hero-q">${E(D.quote)}</p><p class="intro">${E(D.intro)}</p>
+<div class="nav-row"><a class="btn main" href="#why">開始翻閱</a></div></article></section>`
++S.map(sec).join("")+`<footer>${E(D.tag)}　${E(D.name)}</footer>`;
+const tabs=[["top","首頁"],...S.map(s=>[s.id,s.tab])];
+document.getElementById("tabs").innerHTML=tabs.map(t=>`<a href="#${t[0]}" data-t="${t[0]}">${E(t[1])}</a>`).join("");
+const links=[...document.querySelectorAll("#tabs a")];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.setAttribute("aria-current",l.dataset.t===e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+tabs.forEach(t=>io.observe(document.getElementById(t[0])));
+const lb=document.getElementById("lb");let cur=0;
+function show(i){cur=(i+flat.length)%flat.length;const x=flat[cur];lbImg.src=U(x.f);lbImg.alt=x.a;lbCap.textContent=x.a}
+document.addEventListener("click",e=>{const b=e.target.closest(".grid button");if(b){show(+b.dataset.i);lb.showModal()}});
+lbPrev.onclick=()=>show(cur-1);lbNext.onclick=()=>show(cur+1);lbClose.onclick=()=>lb.close();
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+</script>
+</body>
+</html>
